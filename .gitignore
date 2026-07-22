@@ -1,9 +1,18 @@
 # OSX
-#
 .DS_Store
 
+# Windows
+Thumbs.db
+
+# Environment
+.env
+.env.*
+
+# Refact
+.refact/
+!.env.example
+
 # Xcode
-#
 build/
 *.pbxuser
 !default.pbxuser
@@ -22,49 +31,58 @@ DerivedData
 *.xcuserstate
 **/.xcode.env.local
 
-# Android/IntelliJ
-#
+# Android / IntelliJ
 build/
-.idea
-.gradle
+.idea/
+.gradle/
 local.properties
 *.iml
 *.hprof
 .cxx/
-*.keystore
-!debug.keystore
 .kotlin/
 
-# node.js
-#
+# Android Signing Keys
+*.keystore
+*.jks
+!debug.keystore
+
+# Android Build Output
+android/app/build/
+android/build/
+
+# iOS Build Output
+ios/build/
+
+# Node.js
 node_modules/
-npm-debug.log
-yarn-error.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 
-# fastlane
-#
-# It is recommended to not store the screenshots in the git repo. Instead, use fastlane to re-generate the
-# screenshots whenever they are needed.
-# For more information about the recommended setup visit:
-# https://docs.fastlane.tools/best-practices/source-control/
+# Metro
+.metro-health-check*
 
+# React Native Bundle
+*.jsbundle
+*.bundle
+
+# Fastlane
 **/fastlane/report.xml
 **/fastlane/Preview.html
 **/fastlane/screenshots
 **/fastlane/test_output
 
-# Bundle artifact
-*.jsbundle
-
-# Ruby / CocoaPods
+# CocoaPods
 **/Pods/
 /vendor/bundle/
 
-# Temporary files created by Metro to check the health of the file watcher
-.metro-health-check*
+# Coverage
+coverage/
+.coverage
 
-# testing
-/coverage
+# TypeScript
+*.tsbuildinfo
 
 # Yarn
 .yarn/*
@@ -73,3 +91,15 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# VS Code
+.vscode/
+
+# Temporary Files
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# React Native Debugging
+react-native-debugger/
